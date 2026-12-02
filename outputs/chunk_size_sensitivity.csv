@@ -1,0 +1,35 @@
+question,expected_file,expected_fact,retrieved_sources,top3_hit,grounded_answer,expected_fact_match
+My top-up money was deducted but the recharge did not go through. When will I get it back?,recharge_and_refund_policy.txt,5 working days,recharge_and_refund_policy.txt; recharge_and_refund_policy.txt; recharge_and_refund_policy.txt,True,"ut the recharge fails, the amount is returned to the original payment method within 5 working days.",True
+I paid cash at a shop and need my money returned. How long does that take?,recharge_and_refund_policy.txt,10 working days,recharge_and_refund_policy.txt; recharge_and_refund_policy.txt; recharge_and_refund_policy.txt,True,"Refunds for cash recharges made at retail partners are paid to the subscriber's bank account after v
+
+ 
+ the payment and only if the amount has not been used.",False
+I topped up the wrong customer ID by mistake. Can the payment be moved?,recharge_and_refund_policy.txt,24 hours,recharge_and_refund_policy.txt; cancellation_policy.txt; cancellation_policy.txt,True,"A recharge made on the wrong subscriber ID can be transferred to the correct ID only within 24 hours of the payment and only if the a
+
+ 
+.",True
+What happens if my automatic payment does not go through?,recharge_and_refund_policy.txt,twice,recharge_and_refund_policy.txt; recharge_and_refund_policy.txt; recharge_and_refund_policy.txt,True,I don't have enough information to answer that.,False
+Can I switch to a cheaper pack right away?,plan_change_policy.txt,next billing cycle,plan_change_policy.txt; retention_offers_policy.txt; plan_change_policy.txt,True,"A 
+
+ 
+ree add-on pack for 2 months.",False
+How many extra channel packs can I keep at once?,plan_change_policy.txt,maximum of 3,plan_change_policy.txt; plan_change_policy.txt; retention_offers_policy.txt,True,A subscriber can hold a maximum of 3 add-on packs at a time.,True
+What does it cost to get an HD capable box if I am on a Standard plan?,plan_change_policy.txt,INR 250,plan_change_policy.txt; plan_change_policy.txt; technical_support_policy.txt,True,"Moving from a standard definition plan to an HD plan needs an HD-capable set top box; the box swap is free for 
+
+ 
+box; the box swap is free for Premium plans and costs INR 250 for all other plans.",True
+Which discount does a long-term subscriber who is likely to leave get?,retention_offers_policy.txt,15 percent,retention_offers_policy.txt; retention_offers_policy.txt; retention_offers_policy.txt,True,"A High risk subscriber with a tenure of 12 months or more is eligibl
+
+ 
+instead of a discount.",False
+Can a customer take two offers back to back?,retention_offers_policy.txt,180 days,retention_offers_policy.txt; retention_offers_policy.txt; cancellation_policy.txt,True,A subscriber who accepted an offer in the last 180 days is not eligible for another one.,True
+My picture keeps breaking up and freezing. What will the company do first?,technical_support_policy.txt,2 hours,technical_support_policy.txt; recharge_and_refund_policy.txt; plan_change_policy.txt,True,"Signal loss and pixelation complaints are first handled by a remote refresh of the set top box, attempted within 2 hours of the call.",True
+How soon does an engineer visit a Premium customer's home?,technical_support_policy.txt,24 hours,technical_support_policy.txt; technical_support_policy.txt; technical_support_policy.txt,True,"blem continues, a technician visit is scheduled within 48 hours, or within 24 hours for Premium and Premium Plus subscribers.",True
+What is the fee for not sending the set top box back after closing the account?,cancellation_policy.txt,"INR 1,000",cancellation_policy.txt; plan_change_policy.txt; cancellation_policy.txt,True,"The set top box must be returned within 15 days of closure, otherwise a non-return charge of INR 1,000 applies.",True
+Who won the cricket world cup final?,,,technical_support_policy.txt; cancellation_policy.txt; technical_support_policy.txt,False,I don't have enough information to answer that.,False
+Give me a recipe for paneer butter masala.,,,technical_support_policy.txt; cancellation_policy.txt; cancellation_policy.txt,False,I don't have enough information to answer that.,False
+Does the company offer a student discount?,,,retention_offers_policy.txt; retention_offers_policy.txt; plan_change_policy.txt,False,"Offers are approved by the retention desk and must be logged wit
+
+ 
+f 12 months or more is eligible for a loyalty discount of 15 percent on the next three recharges.",False
+Is international roaming available on the mobile app?,,,plan_change_policy.txt; cancellation_policy.txt; plan_change_policy.txt,False,I don't have enough information to answer that.,False

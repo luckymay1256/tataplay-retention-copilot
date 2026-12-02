@@ -1,0 +1,4 @@
+segment_id,segment_name,subscriber_count,mean_tenure_months,mean_hours_watched_per_week,mean_monthly_recharge_inr,churn_rate,subscriber_percentage
+0,Premium Highly Engaged Subscribers,651,34.187403993855604,31.728571428571428,872.5975422427035,0.11059907834101383,27.125
+1,Established Moderate-Usage Subscribers,717,32.415620641562064,13.362203626220364,404.2370990237099,0.1603905160390516,29.875
+2,Newer At-Risk Subscribers,1032,8.145348837209303,13.397383720930232,464.7519379844961,0.3168604651162791,43.0

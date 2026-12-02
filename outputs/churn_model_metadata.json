@@ -1,0 +1,11 @@
+{
+    "selected_model": "Random Forest",
+    "decision_threshold": 0.3,
+    "selection_basis": "Lowest validation business cost",
+    "validation_business_cost_inr": 51900,
+    "test_business_cost_inr": 54600,
+    "test_recall": 0.7184,
+    "test_f1": 0.6091,
+    "missed_churn_cost_inr": 1200,
+    "needless_offer_cost_inr": 300
+}
